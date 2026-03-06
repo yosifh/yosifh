@@ -2,9 +2,6 @@
 
 ### IT Engineer & Full-Stack Developer | AI & Cybersecurity Enthusiast | Building smart 
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=yosifh&label=Profile views&color=0e75b6&style=flat" alt="yosifh" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=yosifh" alt="yosifh" /></a> </p>
 
 - 🔭 I'm currently working on **More One project**
 
