@@ -9,7 +9,7 @@
 
 - 💬 Ask me about **IT Engineer & Full-Stack Developer**
 
-- 📫 How to reach me **info@fortenex.org**
+- 📫 How to reach me **contact@yousifdev.net**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
